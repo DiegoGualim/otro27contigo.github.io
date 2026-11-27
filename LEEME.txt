@@ -1,0 +1,19 @@
+OTRO 27 CONTIGO — PARA EMILY
+
+Página para celebrar el 27 de noviembre de 2026. No se inventa el número de meses de la relación.
+
+PUBLICAR EN GITHUB PAGES
+Descomprime el ZIP. Sube index.html, styles.css, script.js y la carpeta assets a la raíz de tu repositorio.
+En Settings > Pages selecciona Deploy from a branch, rama main, carpeta / (root), y guarda.
+No necesita instalar paquetes ni ejecutar un build.
+Las rutas relativas permiten usarla tanto en TUUSUARIO.github.io como en TUUSUARIO.github.io/tu-repo/.
+Si reemplazas la página anterior, sustituye los tres archivos y sube la nueva carpeta assets.
+
+Puedes abrir index.html para verla en tu equipo.
+Toca el pibble para descubrir cinco mensajes. Abre los tres papelitos. El botón final lanza una celebración.
+No guarda datos ni envía respuestas. La fecha es fija: la página no cambia al pasar el día.
+Las fuentes usan Google Fonts; hay fuentes de respaldo cuando no hay conexión.
+La foto del cachorrito negro con suéter fue proporcionada por ti. Se usa en la portada interactiva y en la carta.
+El contenido se edita en index.html y los mensajes del pibble en script.js.
+
+Al final de la carta hay una segunda sorpresa: felicitaciones por sus exámenes y otro año de universidad aprobado. Utiliza assets/pibble-celebracion.png.
